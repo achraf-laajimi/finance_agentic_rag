@@ -1,0 +1,19 @@
+# Core Framework
+streamlit==1.31.0
+langchain==0.1.9
+langchain-community==0.0.24
+
+# Data Processing
+pandas==2.2.0
+
+# Vector Database & Embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
+pydantic==2.6.1
+
+# Testing
+pytest==8.0.0
